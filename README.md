@@ -1,30 +1,12 @@
 # \# 📊 Amazon Product Analysis Dashboard
 
-# 
-
-# !\[Dashboard](Dashboard\_Screenshot.png)
-
-# 
-
-# \## 📌 Project Overview
-
-# 
-
-# This project focuses on Data Cleaning, Exploratory Data Analysis (EDA), and Interactive Dashboard Development using an Amazon Product Dataset.
-
-# 
+\## 📌 Project Overview
+
+# This project focuses on Data Cleaning, Exploratory Data Analysis (EDA), and Interactive Dashboard Development using an Amazon Product Dataset.
 
 # The objective was to analyze product ratings, discounts, and category-wise distributions to uncover meaningful business insights and present them through a professional Power BI dashboard.
 
-# 
-
-# \---
-
-# 
-
 # \## 🎯 Project Objectives
-
-# 
 
 # \- Clean and preprocess raw dataset
 
@@ -38,13 +20,7 @@
 
 # \- Create interactive Power BI dashboards
 
-# \- Extract actionable business insights
-
-# 
-
-# \---
-
-# 
+# \- Extract actionable business insights
 
 # \## 📂 Dataset Information
 
